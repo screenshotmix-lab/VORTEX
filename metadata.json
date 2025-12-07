@@ -1,0 +1,7 @@
+{
+  "name": "VORTEX VIP",
+  "description": "منصة استثمارية حصرية بواجهة احترافية سوداء وذهبية",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
